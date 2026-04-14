@@ -1,88 +1,335 @@
 <!doctype html>
 <html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Cine Aurora 📽️</title>
-    <meta name="description" content="Cine Aurora - Detalle de la película." />
-    <link rel="icon" href="../assets/favicon/logo-cine.png" />
-    <link rel="stylesheet" href="../css/style.css" />
-  </head>
-  <body>
-    <header>
-      <div>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cine Aurora 📽️</title>
+
+  <link rel="icon" href="../assets/favicon/peli.png" />
+  <link rel="stylesheet" href="../css/detalle.css" />
+</head>
+
+<body>
+
+<header>
+  <div class="logo">
         <h1>Cine Aurora</h1>
-        <img src="../assets/favicon/logo-cine.png" alt="logo-cine-aurora" />
+        <img src="../assets/favicon/cinta2.png" alt="logo-cine-aurora" />
+        <img src="../assets/favicon/vaso2.png" alt="logo-cine-aurora" />
+        <img src="../assets/favicon/peli.png" alt="logo-cine-aurora" />
+        <img src="../assets/favicon/vaso2.png" alt="logo-cine-aurora" />
+        <img src="../assets/favicon/cinta2.png" alt="logo-cine-aurora" />
       </div>
-      <div>
-        <nav>
-          <a href="../index.html">Inicio</a>
-          <a href="../pages/estrenos.html">Próximos estrenos</a>
-          <a href="../pages/login.html">Mi perfil</a>
-        </nav>
+
+  <nav>
+    <a href="../index.html">Inicio</a>
+    <a href="./estrenos.html">Próximos estrenos</a>
+    <a href="./login.html">Mi perfil</a>
+  </nav>
+</header>
+
+<main>
+  <section class="detalle-container">
+    
+    <div class="detalle-poster" id="Minecraft">
+      <img src="../assets/img/minecraft.jpg" alt="Minecraft" width="250">
+    </div>
+
+    <div class="detalle-info">
+
+      <div class="detalle-header">
+        <h1>Minecraft</h1>
+        <h2>Aventura/Comedia</h2>
       </div>
-    </header>
 
-    <main>
-      <section>
-        <div>
-          <img src="../assets/img/poster-1.png" alt="Póster" />
-        </div>
-        <div>
-          <div>
-            <h1>Título</h1>
-            <h2>Lorem ipsum, dolor sit.</h2>
-          </div>
-          <div>
-            <h3>Sinopsis</h3>
-            <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio
-              ullam ipsum corporis quidem, assumenda magni officia recusandae.
-              Tenetur voluptatem architecto, dolores eius, deleniti quam
-              voluptatibus laboriosam ut recusandae animi quisquam!
-            </p>
-          </div>
-          <div>
-            <h3>Duración</h3>
-            <p>155 minutos</p>
-          </div>
+      <div class="detalle-seccion">
+        <h3>Sinopsis</h3>
+        <p>Un portal inesperado arrastra a cuatro adolescentes hacia el Overworld, un mundo pixelado repleto de criaturas hostiles y secretos ocultos. Lo que al principio parece un juego pronto se convierte en una prueba de ingenio y coraje: para sobrevivir, deberán aprender a crear herramientas, levantar refugios y enfrentarse a la oscuridad. Pero el verdadero desafío no está solo en volver a casa, sino en descubrir cómo la imaginación puede cambiar su destino dentro y fuera de ese universo.</p>
+      </div>
 
-          <div>
-            <h3>Género</h3>
-            <p>Ciencia ficción</p>
-          </div>
+      <div class="detalle-seccion">
+        <h3>Duración</h3>
+        <p>101 minutos</p>
+      </div>
 
-          <div>
-            <h3>Director</h3>
-            <p>John Doe</p>
-          </div>
+      <div class="detalle-seccion">
+        <h3>Director</h3>
+        <p>Jared Hess</p>
+      </div>
 
-          <div>
-            <h3>Clasificación</h3>
-            <p>+13</p>
-          </div>
-          <div>
-            <h3>Horarios:</h3>
-            <p>16:00</p>
-            <p>19:00</p>
-            <p>22:00</p>
-          </div>
-          <div>
-            <p>Puntuación: ★★★★☆</p>
-          </div>
-          <a
-            href="#"
-            onclick="
-              alert('Lo sentimos, en este momento no funciona nuestro sistema')
-            "
-            >Comprar entradas</a
-          >
-        </div>
-      </section>
-    </main>
+      <div class="detalle-seccion">
+        <h3>Clasificación</h3>
+        <p>+13</p>
+      </div>
 
-    <footer>
-      <p>&copy; 2026 Cine Aurora - Todos los derechos reservados</p>
-    </footer>
-  </body>
+      <div class="detalle-seccion">
+        <h3>Horarios</h3>
+        <p>16:00 - 19:00 - 22:00</p>
+      </div>
+
+      <div class="detalle-puntuacion">
+        ★★★★☆
+      </div>
+
+      <a class="btn-comprar" href="entradas.html" onclick="alert('Redirigiendo... Entradas para Minecraft')">
+        Comprar entradas
+      </a>
+
+    </div>
+    <br><br><br><br>
+    <hr>
+    <a href="../index.html">Inicio</a>
+    <br><br>
+    <div class="detalle-poster" id="Avatar">
+      <img src="../assets/img/avatar.png" alt="Avatar" width="250">
+    </div>
+
+    <div class="detalle-info">
+
+      <div class="detalle-header">
+        <h1>Avatar</h1>
+        <h2>Ciencia Ficcion/Aventura</h2>
+      </div>
+
+      <div class="detalle-seccion">
+        <h3>Sinopsis</h3>
+        <p>Tercera entrega de la saga "Avatar". Presenta al Pueblo de las Cenizas, un clan Na'vi no tan pacífico que utilizará la violencia si lo necesita para conseguir sus objetivos, aunque sea contra otros clanes. </p>
+      </div>
+
+      <div class="detalle-seccion">
+        <h3>Duración</h3>
+        <p>197 minutos</p>
+      </div>
+
+      <div class="detalle-seccion">
+        <h3>Director</h3>
+        <p>James Cameron</p>
+      </div>
+
+      <div class="detalle-seccion">
+        <h3>Clasificación</h3>
+        <p>+13</p>
+      </div>
+
+      <div class="detalle-seccion">
+        <h3>Horarios</h3>
+        <p>16:00 - 19:00 - 22:00</p>
+      </div>
+
+      <div class="detalle-puntuacion">
+        ★★★★☆
+      </div>
+
+      <a class="btn-comprar" href="entradas.html" onclick="alert('Redirigiendo... Entradas para Avatar')">
+        Comprar entradas
+      </a>
+
+    </div>
+    <br><br><br><br>
+    <hr>
+       <a href="../index.html">Inicio</a>
+    <br><br>
+    <div class="detalle-poster" id="Fin del Mundo">
+      <img src="../assets/img/fin-del-mundo.jpg" alt="Fin del Mundo" width="250">
+    </div>
+
+    <div class="detalle-info">
+
+      <div class="detalle-header">
+        <h1>Fin del Mundo</h1>
+        <h2>Ciencia Ficcion</h2>
+      </div>
+
+      <div class="detalle-seccion">
+        <h3>Sinopsis</h3>
+        <p>El profesor de ciencias Ryland Grace (Ryan Gosling) se despierta en una nave espacial a años luz de casa sin recordar quién es ni cómo ha llegado hasta allí. A medida que recupera la memoria, empieza a descubrir su misión: resolver el enigma de la misteriosa sustancia que provoca la extinción del sol. Deberá recurrir a sus conocimientos científicos y a sus ideas poco ortodoxas para salvar todo lo que hay en la Tierra de la extinción... pero una amistad inesperada significa que quizá no tenga que hacerlo solo.</p>
+      </div>
+
+      <div class="detalle-seccion">
+        <h3>Duración</h3>
+        <p>156 minutos</p>
+      </div>
+
+      <div class="detalle-seccion">
+        <h3>Director</h3>
+        <p>Phil Lord | Crispher Miller</p>
+      </div>
+
+      <div class="detalle-seccion">
+        <h3>Clasificación</h3>
+        <p>+13</p>
+      </div>
+
+      <div class="detalle-seccion">
+        <h3>Horarios</h3>
+        <p>16:00 - 19:00 - 22:00</p>
+      </div>
+
+      <div class="detalle-puntuacion">
+        ★★★★☆
+      </div>
+
+      <a class="btn-comprar" href="#" onclick="alert('Sistema no disponible')">
+        Comprar entradas
+      </a>
+
+    </div>
+    <br><br><br><br>
+    <hr>
+       <a href="../index.html">Inicio</a>
+    <br><br>
+    <div class="detalle-poster" id="Super Mario Galaxy">
+      <img src="../assets/img/super-mario.jpg" alt="Super Mario Galaxy" width="250">
+    </div>
+
+    <div class="detalle-info">
+
+      <div class="detalle-header">
+        <h1>Super Mario Galaxy</h1>
+        <h2>Infantil/comedia</h2>
+      </div>
+
+      <div class="detalle-seccion">
+        <h3>Sinopsis</h3>
+        <p>Mario (Chris Pratt) y Luigi (Charlie Day), los hermanos plomeros, se dedican a resolver todo tipo de problemas cotidianos en su nuevo hogar, el Reino Champiñón, con su habitual actitud positiva. Mientras ayudan a la princesa Peach (Anya Taylor-Joy) e intentan reformar a un diminuto Bowser (Jack Black) que está encarcelado, conocen a un nuevo compañero: Yoshi (Donald Glover). Sin embargo, la fiesta de cumpleaños de la princesa Peach desencadena una aventura galáctica que envía a Mario y Luigi al espacio para detener los malvados planes de Bowser Jr. (Benny Safdie) y salvar a Rosalina (Brie Larson).</p>
+      </div>
+
+      <div class="detalle-seccion">
+        <h3>Duración</h3>
+        <p>98 minutos</p>
+      </div>
+
+      <div class="detalle-seccion">
+        <h3>Director</h3>
+        <p>Aaron Horvath | Michael Jelenic</p>
+      </div>
+
+      <div class="detalle-seccion">
+        <h3>Clasificación</h3>
+        <p>+13</p>
+      </div>
+
+      <div class="detalle-seccion">
+        <h3>Horarios</h3>
+        <p>16:00 - 19:00 - 22:00</p>
+      </div>
+
+      <div class="detalle-puntuacion">
+        ★★★★☆
+      </div>
+
+      <a class="btn-comprar" href="#" onclick="alert('Sistema no disponible')">
+        Comprar entradas
+      </a>
+
+    </div>
+    <br><br><br><br>
+    <hr>
+       <a href="../index.html">Inicio</a>
+    <br><br>
+    <div class="detalle-poster" id="Scream 7">
+      <img src="../assets/img/scream7.jpg" alt="Scream 7" width="250">
+    </div>
+
+    <div class="detalle-info">
+
+      <div class="detalle-header">
+        <h1>Scream 7</h1>
+        <h2>Terror/Suspenso</h2>
+      </div>
+
+      <div class="detalle-seccion">
+        <h3>Sinopsis</h3>
+        <p>Años después de los asesinatos de 2022, Sidney Prescott se encuentra retirada junto a su familia en la ciudad de Pine Grove, hasta que una llamada de un rostro conocido del pasado amenaza su vida y la de su hija mayor, Tatum. Con una relación madre-hija tensa, Sidney deberá preparar a Tatum para enfrentarse al nuevo Ghostface, que esta decidido a quemar todo su legado.</p>
+      </div>
+
+      <div class="detalle-seccion">
+        <h3>Duración</h3>
+        <p>114 minutos</p>
+      </div>
+
+      <div class="detalle-seccion">
+        <h3>Director</h3>
+        <p>Kevin Williamson</p>
+      </div>
+
+      <div class="detalle-seccion">
+        <h3>Clasificación</h3>
+        <p>+13</p>
+      </div>
+
+      <div class="detalle-seccion">
+        <h3>Horarios</h3>
+        <p>16:00 - 19:00 - 22:00</p>
+      </div>
+
+      <div class="detalle-puntuacion">
+        ★★★★☆
+      </div>
+
+      <a class="btn-comprar" href="#" onclick="alert('Sistema no disponible')">
+        Comprar entradas
+      </a>
+
+    </div>
+    <br><br><br><br>
+    <hr>
+       <a href="../index.html">Inicio</a>
+    <br><br>
+    <div class="detalle-poster" id="Jugada Maestra">
+      <img src="../assets/img/jugada-maestra.jpg" alt="Jugada Maestra" width="250">
+    </div>
+
+    <div class="detalle-info">
+
+      <div class="detalle-header">
+        <h1>Jugada Maestra</h1>
+        <h2>Triller</h2>
+      </div>
+
+      <div class="detalle-seccion">
+        <h3>Sinopsis</h3>
+        <p></p>
+      </div>
+
+      <div class="detalBecket, un potencial heredero de una fortuna millonaria, solo tiene un pequeño problema: que es el octavo en la línea de sucesión. Lo cual, por supuesto, tiene una fácil solución: matarlos a todos hasta que solo quede él.le-seccion">
+        <h3>Duración</h3>
+        <p>105 minutos</p>
+      </div>
+
+      <div class="detalle-seccion">
+        <h3>Director</h3>
+        <p>John Patton Ford</p>
+      </div>
+
+      <div class="detalle-seccion">
+        <h3>Clasificación</h3>
+        <p>+13</p>
+      </div>
+
+      <div class="detalle-seccion">
+        <h3>Horarios</h3>
+        <p>16:00 - 19:00 - 22:00</p>
+      </div>
+
+      <div class="detalle-puntuacion">
+        ★★★★☆
+      </div>
+
+      <a class="btn-comprar" href="#" onclick="alert('Sistema no disponible')">
+        Comprar entradas
+      </a>
+
+    </div>
+    <br><br><br><br>
+    <hr>
+
+  </section>
+</main>
+
+<footer class="footer">
+  <p> &copy; 2026 Cine Aurora - Todos los derechos reservados<</p>
+</footer>
+
+</body>
 </html>

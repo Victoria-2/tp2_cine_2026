@@ -1,16 +1,23 @@
 @import url(./components/poster.css); /* solo tiene modificado las dimensiones de las img */
+@import url(components/grids.css);
+@import url(components/card-horizontal.css);
+@import url("./components/nav.css");
+@import url("./detalle.css");
+@import url("components/footer.css");
+@import url("./components/button.css");
+@import url(components/card-vertical.css);
 
 /* Paletas de colores que pueden usar: */
 
 /* Paleta 1: */
-/*:root {
+:root {
   --color-fondo: #0f172a;
   --color-superficie: #1e293b;
   --color-primario: #e11d48;
   --color-secundario: #f59e0b;
   --color-texto: #f8fafc;
   --color-texto-suave: #94a3b8;
-}*/
+}
 
 /* Paleta 2: */
 /*:root {
@@ -31,3 +38,18 @@
   --color-texto: #ffffff;
   --color-texto-suave: #b3b3b3;
 }*/
+
+@media (max-width: 1024px) {
+  section {
+    grid-template-columns: repeat(2, 1fr); 
+    grid-template-rows: auto;         
+  }
+}
+
+/* Celulares (pantallas chicas) */
+@media (max-width: 600px) {
+  section {
+    grid-template-columns: 1fr; 
+    grid-template-rows: auto;   
+  }
+}
