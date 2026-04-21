@@ -7,15 +7,18 @@
     <meta name="description" content="Cine Aurora - Login" />
     <link rel="icon" href="../assets/favicon/logo-cine.png" />
     <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/components/header.css" />
+    <link rel="stylesheet" href="../css/components/nav.css" />
+    <link rel="stylesheet" href="../css/components/footer.css" />
   </head>
 
   <body>
     <header>
-      <div>
+      <div class="Logo">
         <h1>Cine Aurora</h1>
         <img src="../assets/favicon/logo-cine.png" alt="logo-cine-aurora" />
       </div>
-      <div>
+      <div class="Menu">
         <nav>
           <a href="../index.html">Inicio</a>
           <a href="./estrenos.html">Próximos estrenos</a>
@@ -23,19 +26,20 @@
         </nav>
       </div>
     </header>
-    <main>
-      <form action="perfil.html">
+    <main class="login-container">
+      <form class="login-form" action="perfil.html">
         <h2>Acceso Clientes</h2>
-        <div>
+        <div class="form-group">
           <label>Email</label>
-          <input type="email" required />
+          <input class="form-input" type="email" required />
         </div>
-        <div>
+        <div class="form-group">
           <label>Contraseña</label>
-          <input type="password" required />
+          <input class="form-input" type="password" required />
         </div>
-        <button type="submit">Ingresar</button>
-        <p>¿No eres miembro? <a href="registro.html">Regístrate</a></p>
+        <button class= "login-button" type="submit">Ingresar</button>
+        <p class="login-text">
+          ¿No eres miembro? <a href="registro.html">Regístrate</a></p>
       </form>
     </main>
 
